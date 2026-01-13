@@ -1,0 +1,26 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Debugging
+.gdb_history
+.lldb_history
+
+# Generated documentation
+/target/doc/
+
+# Test outputs
+*.profraw
+*.profdata
+
+# OS-specific
+Thumbs.db
